@@ -2,7 +2,7 @@
   <img src="./blackhole_ascii_github_v2.gif" width="75%" alt="Black hole with ASCII rain" />
 </p>
 
-<h2 align="center">Hey, I'm Mriganko 👋</h2>
+<h2 align="center">Helloww, I'm Mriganko 👋</h2>
 
 <p align="center">
   B.Tech CSE (AI & ML) student · Developer · Curious builder
@@ -63,15 +63,6 @@ Research project exploring drift-aware radiation monitoring and a synthetic hard
 
 <p align="center">
 Machine Learning · Rust · Systems Programming · Backend Development
-</p>
-
----
-
-<h3 align="center">📊 GitHub Statistics</h3>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mriibyte&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mriibyte&layout=compact&theme=github_dark&hide_border=true" />
 </p>
 
 ---
